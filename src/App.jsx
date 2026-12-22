@@ -76,7 +76,7 @@ function App() {
           </p>
           <div className="hero-actions">
             <a
-              href="https://github.com/AthipMix/FrontEnd-CI-CD"
+              href="https://github.com/MojiNoSoCute/FrontEnd-CI-CD"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary"
