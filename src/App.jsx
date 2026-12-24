@@ -790,10 +790,10 @@ export default function App() {
 
                 <button
                   onClick={handleCallTram}
-                  className="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.99] text-white text-sm font-semibold shadow-md shadow-blue-600/20 flex items-center justify-center gap-2 transition-all"
+                  className="w-full py-3 rounded-xl bg-green-600 hover:bg-blue-700 active:scale-[0.99] text-white text-sm font-semibold shadow-md shadow-blue-600/20 flex items-center justify-center gap-2 transition-all"
                 >
                   <Bus className="w-4 h-4" />
-                  <span>เรียกรถที่ {pickupStop.id}</span>
+                  <span>มารับที่นี้ {pickupStop.id}</span>
                 </button>
 
                 <div className="pt-1 space-y-2.5">
